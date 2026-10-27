@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="electric-winch">
+<line x1="60" y1="240" x2="420" y2="240" stroke="#243240" stroke-width="2" stroke-linecap="round"/>
+<rect x="80" y="200" width="320" height="40" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<circle cx="96" cy="220" r="3" fill="#243240" stroke="#243240" stroke-width="1.6"/>
+<circle cx="384" cy="220" r="3" fill="#243240" stroke="#243240" stroke-width="1.6"/>
+<rect x="150" y="120" width="14" height="80" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<rect x="290" y="120" width="14" height="80" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<rect x="164" y="134" width="126" height="56" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<line x1="172" y1="134" x2="172" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="180" y1="134" x2="180" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="188" y1="134" x2="188" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="196" y1="134" x2="196" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="204" y1="134" x2="204" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="212" y1="134" x2="212" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="220" y1="134" x2="220" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="228" y1="134" x2="228" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="236" y1="134" x2="236" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="244" y1="134" x2="244" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="252" y1="134" x2="252" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="260" y1="134" x2="260" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="268" y1="134" x2="268" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="276" y1="134" x2="276" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="284" y1="134" x2="284" y2="190" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<path d="M 290 150 L 380 150" fill="none" stroke="#243240" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="378.4" y="128" width="27.200000000000003" height="20.8" rx="2" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<circle cx="392" cy="138.4" r="5.6000000000000005" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<rect x="389.6" y="148.8" width="4.800000000000001" height="8.0" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<path d="M 392 156.8 L 392 161.60000000000002 A 10.4 10.4 0 1 0 381.6 172.00000000000003 L 381.6 164.00000000000003" fill="none" stroke="#115C88" stroke-width="4.16" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84" y="136" width="56" height="50" rx="3" fill="#E6EAEE" stroke="#243240" stroke-width="1.6"/>
+<line x1="95.2" y1="139" x2="95.2" y2="183" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="106.4" y1="139" x2="106.4" y2="183" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="117.6" y1="139" x2="117.6" y2="183" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<line x1="128.8" y1="139" x2="128.8" y2="183" stroke="#C2CAD2" stroke-width="1" stroke-linecap="round"/>
+<rect x="140" y="151.0" width="6" height="20.0" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<rect x="140" y="126" width="12" height="70" rx="0" fill="#E6EAEE" stroke="#243240" stroke-width="1.6"/>
+<rect x="316" y="150" width="60" height="50" rx="0" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<circle cx="330" cy="166" r="4" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<circle cx="348" cy="166" r="4" fill="#FFFFFF" stroke="#243240" stroke-width="1.6"/>
+<rect x="326" y="180" width="40" height="8" rx="0" fill="#E6EAEE" stroke="#243240" stroke-width="1.6"/>
+</svg>
