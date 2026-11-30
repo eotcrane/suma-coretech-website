@@ -66,7 +66,7 @@
     if (product) {
       if (chip) { chip.querySelector("strong").textContent = product; chip.classList.add("is-on"); }
       if (message && !message.value) message.value = "Enquiry about: " + product + "\n";
-      var map = { cranes: "LOADMATE crane", hoists: "LOADMATE hoist or chain pulley block", components: "Winch, trolley, lifting beam or crane kit", spm: "Special purpose machine", service: "Service, AMC or spares" };
+      var map = { cranes: "Crane", hoists: "Hoist or chain pulley block", components: "Winch, trolley, lifting beam or crane kit", spm: "Special purpose machine", service: "Service, AMC or spares" };
       if (select && map[group]) select.value = map[group];
     }
 
