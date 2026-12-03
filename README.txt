@@ -58,8 +58,6 @@ images/favicon.svg    Browser tab icon
 Replace before going live
 -------------------------
 Search all .html files for these and replace with the real details:
-  Office address line 1/2   office address, pincode 590 0XX (footer + contact page)
-  29XXXXXXXXXXXXX           GSTIN
   "Add the year", "Add the firm's history", "Add the works address",
   "Add directions"           on about.html / contact.html
 
