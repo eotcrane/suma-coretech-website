@@ -292,11 +292,6 @@ p + p { margin-top: 0.8em; }
 .page-banner .crumbs a:hover { color: var(--blue); }
 .page-banner .lead { margin-top: 12px; }
 
-/* ---------- WhatsApp button ---------- */
-.wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 40; width: 54px; height: 54px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
-.wa-float svg { width: 28px; height: 28px; }
-.wa-float:hover { color: #fff; background: #1ebe5a; }
-
 @media (prefers-reduced-motion: reduce) {
   #ropes, #hookblock, #load { animation: none; }
   #ropes { transform: scaleY(2.2); } #hookblock { transform: translateY(120px); } #load { transform: translateY(-60px); }

@@ -19,7 +19,6 @@ jib-cranes-belagavi.html             Hub: pillar jib, wall jib, wall travelling 
 hoists-belagavi.html                 Hub: wire rope hoist, chain hoist, chain pulley block
 crane-components-belagavi.html       Hub: crane kit, trolley, winch, transfer trolley, lifting beam
 areas.html            Areas we serve: Belagavi industrial areas, North Karnataka, Kolhapur, Goa
-service.html          Installation, load testing, AMC comparison, breakdown, spares, FAQ
 contact.html          Enquiry form (checks fields, shows a confirmation; does not send yet), map
 404.html              Not-found page
 sitemap.xml           Submit in Google Search Console
@@ -31,7 +30,7 @@ Local SEO built in
   and the Udyambag, Machhe, Honaga and nearby searches.
 - LocalBusiness schema (JSON-LD) on every page with Belagavi address region,
   opening hours, service areas and the product catalogue; FAQPage schema on
-  Home, Service, SPM and every hub; Product schema for every crane type and
+  Home, SPM and every hub; Product schema for every crane type and
   SPM; BreadcrumbList on every page.
 - Canonical URLs, Open Graph share image (images/og-image.png), geo meta tags.
 - One "Authorised dealer: LOADMATE Industries" credit in the footer; the
@@ -59,12 +58,8 @@ images/favicon.svg    Browser tab icon
 Replace before going live
 -------------------------
 Search all .html files for these and replace with the real details:
-  +91 XXXXX XXXXX           phone (also tel:+910000000000 in the links)
-  wa.me/910000000000        WhatsApp number: replace 910000000000 with 91 + the 10-digit mobile
-                            (used by every Enquire card, the floating button and the service page)
   info@yourdomain.in        general email
   sales@yourdomain.in       sales email
-  service@yourdomain.in     service email
   Office address line 1/2   office address, pincode 590 0XX (footer + contact page)
   29XXXXXXXXXXXXX           GSTIN
   "Add the year", "Add the firm's history", "Add the works address",
@@ -82,8 +77,6 @@ Content to confirm
 - SPM specifications on spm-machines.html are generic. Fill them from the
   real machine data (the IndiaMART listing, indiamart.com/suma-coretech-engineering).
 - Towns and distances on the about.html map: edit to the agreed territory.
-- AMC terms on service.html are indicative; set the real visit counts and
-  attendance targets.
 - LOADMATE facts used: est. 1991, 35+ years, exports to 30+ countries,
   ISO 9001:2015, ISO 45001:2018, ZED Gold (2025), CE (Machinery Directive
   2006/42/EC, 2026), customers Tata Steel, AM/NS India, JSW, L&T.
@@ -98,8 +91,7 @@ Before publishing
 How the Enquire buttons work
 ----------------------------
 Every product card has "Enquire now" (opens contact.html with the product
-name and category already filled into the form) and "WhatsApp" (opens a
-WhatsApp chat with the product name typed in). The AMC cards do the same.
+name and category already filled into the form).
 
 Colours and type (css/style.css, top of file)
 ----------------------------------------------
