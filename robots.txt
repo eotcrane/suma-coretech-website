@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eotcrane.github.io/suma-coretech-website/sitemap.xml
+Sitemap: https://sumacoretech.com/sitemap.xml

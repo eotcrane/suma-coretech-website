@@ -5,7 +5,7 @@ Open index.html in Chrome, Edge or Firefox. Nothing to install and no
 internet needed: the font, the drawings and the scripts are all in this
 folder.
 
-Live at: https://eotcrane.github.io/suma-coretech-website/
+Live at: https://sumacoretech.com/
 
 Folder
 ------
@@ -41,7 +41,7 @@ Local SEO built in
 Three things that will actually make it rank in Belagavi
 ---------------------------------------------------------
 1. Own domain pointed at this site (a github.io address will not rank for
-   local terms). Then replace "https://eotcrane.github.io/suma-coretech-website/"
+   local terms). Then replace "https://sumacoretech.com/"
    in every file in one find-and-replace.
 2. Google Business Profile for Suma Coretech Engineering at the Belagavi works,
    categories "Crane dealer" and "Machine shop" / "Machinery manufacturer", with

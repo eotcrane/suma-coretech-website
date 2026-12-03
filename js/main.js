@@ -95,10 +95,57 @@
         allOk = allOk && ok;
       });
       if (!allOk) { first.focus(); return; }
-      // UI only: replace this block with the call to your email service / CRM.
-      form.classList.add("is-done");
-      var done = form.querySelector(".form__done");
-      if (done) { done.setAttribute("tabindex", "-1"); done.focus(); }
+      // Email the enquiry to sales@sumacoretech.com through Web3Forms.
+      var btn = form.querySelector('button[type="submit"]');
+      var err = form.querySelector("[data-form-error]");
+      if (!err) {
+        err = document.createElement("p");
+        err.setAttribute("data-form-error", "");
+        err.setAttribute("role", "alert");
+        err.style.cssText = "color:#b00020;margin:16px 0 0;font-weight:600";
+        err.hidden = true;
+        form.appendChild(err);
+      }
+      var val = function (name) {
+        var el = form.elements[name];
+        return el && el.value ? el.value.trim() : "";
+      };
+      var payload = {
+        access_key: "79703252-40ef-41e4-b33c-d6bff80d0798",
+        subject: "Website enquiry: " + val("interest") + " - " + val("company"),
+        from_name: "sumacoretech.com enquiry form",
+        name: val("name"),
+        company: val("company"),
+        phone: val("phone"),
+        email: val("email"),
+        enquiry_about: val("interest"),
+        message: val("message")
+      };
+      var label = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+      err.hidden = true;
+      var reset = function () {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+      };
+      var fail = function () {
+        reset();
+        err.textContent = "Sorry, your enquiry could not be sent. Please try again, or call +91 97434 55082.";
+        err.hidden = false;
+      };
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data || !data.success) { fail(); return; }
+          reset();
+          form.classList.add("is-done");
+          var done = form.querySelector(".form__done");
+          if (done) { done.setAttribute("tabindex", "-1"); done.focus(); }
+        })
+        .catch(fail);
     });
   }
 
