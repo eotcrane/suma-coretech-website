@@ -1,0 +1,4 @@
+Contact: mailto:sales@sumacoretech.com
+Expires: 2027-12-03T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://sumacoretech.com/.well-known/security.txt
