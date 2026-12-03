@@ -141,6 +141,10 @@
         .then(function (data) {
           if (!data || !data.success) { fail(); return; }
           reset();
+          // Count the enquiry in Google Analytics (no personal details are sent).
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "generate_lead", { form_name: "enquiry", enquiry_about: val("interest") });
+          }
           form.classList.add("is-done");
           var done = form.querySelector(".form__done");
           if (done) { done.setAttribute("tabindex", "-1"); done.focus(); }
