@@ -336,6 +336,10 @@ p + p { margin-top: 0.8em; }
 .type-table td:first-child a { text-decoration: none; }
 .type-table td:first-child a:hover { text-decoration: underline; }
 .map-embed--live { border: 0; padding: 0; display: block; width: 100%; }
+
+/* ---------- product photos (fill the frame edge to edge) ---------- */
+.card__figure.photo, .hub-row__figure.photo, .type-figure.photo, .brand-box figure.photo { padding: 0; overflow: hidden; background: #fff; }
+.photo img { width: 100%; max-width: none; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 0; }
 @media (max-width: 900px) {
   .hub-row, .type-head, .type-detail { grid-template-columns: 1fr; }
   .type-figure { position: static; max-width: 520px; }
